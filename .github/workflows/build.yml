@@ -138,4 +138,3 @@ jobs:
           cp ChunniLal/PC/dist/ChunniLal.exe "ChunniLal-PC-$V.exe"
           gh release delete "pc-v$V" --yes --cleanup-tag || true
           gh release create "pc-v$V" "ChunniLal-PC-$V.exe" --title "Chunni Lal PC v$V" --notes-file ChunniLal/PC/CHANGELOG_PC.txt --latest=false
-
